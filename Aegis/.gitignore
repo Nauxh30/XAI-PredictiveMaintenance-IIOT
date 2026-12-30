@@ -1,0 +1,39 @@
+# Local Python environment and test output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+screenshots/
+
+# Private settings, runtime logs and machine readings
+.env
+.env.*
+!.env.example
+*.log
+*.db*
+*.sqlite*
+*.tmp
+.aegis-project-id
+data/*
+!data/demo_fleet.csv
+!data/maintenance_data.csv
+!data/paper.json
+
+# Only the distributed model, metadata and demo cache belong in Git.
+models/*
+!models/predictive_maintenance.joblib
+!models/versions.json
+!models/evaluation.json
+!models/demo_scores.json
+
+# Local editor settings
+.vscode/*
+!.vscode/launch.json
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# The demo cache depends on the exact bytes of demo_fleet.csv.
+*.csv text eol=lf
+*.joblib binary
+*.ttf binary
+*.png binary
